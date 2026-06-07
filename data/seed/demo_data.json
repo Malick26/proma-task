@@ -1,0 +1,454 @@
+{
+  "description": "Données de démo PROMA — formateurs couvrant domaines, niveaux RNCP 6/7, Paris/Lyon",
+  "teachers": [
+    {
+      "id": "proma_demo_martin_dupont",
+      "firstname": "Martin",
+      "lastname": "DUPONT",
+      "email": "proma_demo_martin_dupont@dev.local",
+      "civility": "Monsieur",
+      "studyLevel": "Bac +5",
+      "studyLevelNumeric": 6,
+      "experienceLevel": "8-15 ans",
+      "cities": ["Paris"],
+      "departements": ["75", "92", "93"],
+      "languages": ["français", "anglais"],
+      "specialties": ["Management & Pilotage de projet"],
+      "professionalDomains": ["Entrepreneuriat & Innovation"],
+      "professionalSpecialties": ["Pilotage de projet", "Gestion de projet agile"],
+      "romeCompetenciesIds": ["404364", "120246", "491422"],
+      "prestationTypes": ["Présentiel"],
+      "prestationLevels": ["AZQVf30Or12HPtFulAbK"],
+      "nationality": "France",
+      "isSeeded": true,
+      "isPromaDemo": true
+    },
+    {
+      "id": "proma_demo_sophie_leroy",
+      "firstname": "Sophie",
+      "lastname": "LEROY",
+      "email": "proma_demo_sophie_leroy@dev.local",
+      "civility": "Madame",
+      "studyLevel": "Bac > +5",
+      "studyLevelNumeric": 7,
+      "experienceLevel": "> 15 ans",
+      "cities": ["Paris"],
+      "departements": ["75", "77", "78"],
+      "languages": ["français"],
+      "specialties": ["Data & Intelligence artificielle"],
+      "professionalDomains": ["Data Test , Analytics & Intelligence artificielle"],
+      "professionalSpecialties": ["Machine Learning", "Data Engineering"],
+      "romeCompetenciesIds": ["300390", "477937", "496899"],
+      "prestationTypes": ["Présentiel"],
+      "prestationLevels": ["IlvnzjhVFvE0DnUYb1At"],
+      "nationality": "France",
+      "isSeeded": true,
+      "isPromaDemo": true
+    },
+    {
+      "id": "proma_demo_karim_benali",
+      "firstname": "Karim",
+      "lastname": "BENALI",
+      "email": "proma_demo_karim_benali@dev.local",
+      "civility": "Monsieur",
+      "studyLevel": "Bac +5",
+      "studyLevelNumeric": 6,
+      "experienceLevel": "3-7 ans",
+      "cities": ["Lyon"],
+      "departements": ["69"],
+      "languages": ["français", "arabe"],
+      "specialties": ["Marketing & Communication"],
+      "professionalDomains": ["Marketing, Communication et Marque"],
+      "professionalSpecialties": ["Marketing digital", "Stratégie social media"],
+      "romeCompetenciesIds": ["476815", "476812", "512981"],
+      "prestationTypes": ["Présentiel"],
+      "prestationLevels": ["AZQVf30Or12HPtFulAbK"],
+      "nationality": "France",
+      "isSeeded": true,
+      "isPromaDemo": true
+    },
+    {
+      "id": "proma_demo_claire_moreau",
+      "firstname": "Claire",
+      "lastname": "MOREAU",
+      "email": "proma_demo_claire_moreau@dev.local",
+      "civility": "Madame",
+      "studyLevel": "Bac > +5",
+      "studyLevelNumeric": 7,
+      "experienceLevel": "8-15 ans",
+      "cities": ["Lyon"],
+      "departements": ["69", "01"],
+      "languages": ["français", "anglais"],
+      "specialties": ["Finance & Comptabilité"],
+      "professionalDomains": ["Finance, Gestion & Pilotage de la performance"],
+      "professionalSpecialties": ["Contrôle de gestion", "Analyse financière"],
+      "romeCompetenciesIds": ["101360", "477937", "120731"],
+      "prestationTypes": ["Présentiel"],
+      "prestationLevels": ["IlvnzjhVFvE0DnUYb1At"],
+      "nationality": "France",
+      "isSeeded": true,
+      "isPromaDemo": true
+    },
+    {
+      "id": "proma_demo_thomas_bernard",
+      "firstname": "Thomas",
+      "lastname": "BERNARD",
+      "email": "proma_demo_thomas_bernard@dev.local",
+      "civility": "Monsieur",
+      "studyLevel": "Bac +5",
+      "studyLevelNumeric": 6,
+      "experienceLevel": "8-15 ans",
+      "cities": ["Paris"],
+      "departements": ["75", "94"],
+      "languages": ["français"],
+      "specialties": ["Droit, économie & Régulation"],
+      "professionalDomains": ["Droit, Conformité & Gouvernance"],
+      "professionalSpecialties": ["Droit des affaires", "Conformité RGPD"],
+      "romeCompetenciesIds": ["102510", "492508", "494735"],
+      "prestationTypes": ["Présentiel"],
+      "prestationLevels": ["AZQVf30Or12HPtFulAbK"],
+      "nationality": "France",
+      "isSeeded": true,
+      "isPromaDemo": true
+    },
+    {
+      "id": "proma_demo_amelie_petit",
+      "firstname": "Amélie",
+      "lastname": "PETIT",
+      "email": "proma_demo_amelie_petit@dev.local",
+      "civility": "Madame",
+      "studyLevel": "Bac > +5",
+      "studyLevelNumeric": 7,
+      "experienceLevel": "3-7 ans",
+      "cities": ["Lyon"],
+      "departements": ["69", "42"],
+      "languages": ["français", "espagnol"],
+      "specialties": ["Ressources Humaines & Gestions des Talents"],
+      "professionalDomains": ["Ressources humaines & Développement des talents"],
+      "professionalSpecialties": ["Gestion des talents", "Recrutement"],
+      "romeCompetenciesIds": ["477937", "496899", "514860"],
+      "prestationTypes": ["Présentiel"],
+      "prestationLevels": ["IlvnzjhVFvE0DnUYb1At"],
+      "nationality": "France",
+      "isSeeded": true,
+      "isPromaDemo": true
+    },
+    {
+      "id": "proma_demo_julien_roux",
+      "firstname": "Julien",
+      "lastname": "ROUX",
+      "email": "proma_demo_julien_roux@dev.local",
+      "civility": "Monsieur",
+      "studyLevel": "Bac +5",
+      "studyLevelNumeric": 6,
+      "experienceLevel": "> 15 ans",
+      "cities": ["Paris", "Lyon"],
+      "departements": ["75", "69"],
+      "languages": ["français", "anglais"],
+      "specialties": ["Commerce & Vente"],
+      "professionalDomains": ["Commerce, Vente & Développement commerciale"],
+      "professionalSpecialties": ["Négociation commerciale", "Business development"],
+      "romeCompetenciesIds": ["508871", "121747", "495938"],
+      "prestationTypes": ["Présentiel"],
+      "prestationLevels": ["AZQVf30Or12HPtFulAbK", "IlvnzjhVFvE0DnUYb1At"],
+      "nationality": "France",
+      "isSeeded": true,
+      "isPromaDemo": true
+    },
+    {
+      "id": "proma_demo_nadia_el_amrani",
+      "firstname": "Nadia",
+      "lastname": "EL AMRANI",
+      "email": "proma_demo_nadia_el_amrani@dev.local",
+      "civility": "Madame",
+      "studyLevel": "Bac > +5",
+      "studyLevelNumeric": 7,
+      "experienceLevel": "8-15 ans",
+      "cities": ["Paris"],
+      "departements": ["75", "93", "95"],
+      "languages": ["français", "anglais"],
+      "specialties": ["Industrie & Supply chain"],
+      "professionalDomains": ["Logistique, Achats & Supply chain"],
+      "professionalSpecialties": ["Supply chain management", "Achats responsables"],
+      "romeCompetenciesIds": ["481236", "120963", "404778"],
+      "prestationTypes": ["Présentiel"],
+      "prestationLevels": ["IlvnzjhVFvE0DnUYb1At"],
+      "nationality": "France",
+      "isSeeded": true,
+      "isPromaDemo": true
+    }
+  ],
+  "teacherHistories": [
+    {
+      "teacherId": "proma_demo_martin_dupont",
+      "totalHours": 120,
+      "prestationTypes": [
+        {"id": "xenTyq7aeLiJWioI40Bm", "label": "Module de cours", "hours": 80, "occurences": 10},
+        {"id": "IvVACPcM15dxCGYmHsyg", "label": "Formation professionnelle", "hours": 40, "occurences": 2}
+      ],
+      "prestationLevels": [
+        {"id": "AZQVf30Or12HPtFulAbK", "label": "M2", "hours": 60, "occurences": 6},
+        {"id": "IlvnzjhVFvE0DnUYb1At", "label": "MBA", "hours": 60, "occurences": 6}
+      ],
+      "professionalDomains": [
+        {"id": "WARXaVNw24zeR5P87tnT", "label": "Entrepreneuriat & Innovation", "hours": 120, "occurences": 12}
+      ],
+      "romeCompetencies": [
+        {"id": "404364", "label": "Piloter un projet (phases et équipe)", "hours": 60, "occurences": 6, "averageWeight": 0.85},
+        {"id": "120246", "label": "Gestion de projet", "hours": 60, "occurences": 6, "averageWeight": 0.82}
+      ],
+      "schools": [{"id": "5VMVolLKynYcQqS4hdAs", "label": "DC LYON", "hours": 40, "occurences": 4}],
+      "activitySectors": [{"id": "tYF5jg5Q1I8j0e4c20BW", "label": "Entrepreneuriat & Startups", "hours": 120, "occurences": 12}],
+      "professionalSpecialties": [],
+      "professionalSubDomains": [],
+      "diplomas": []
+    },
+    {
+      "teacherId": "proma_demo_sophie_leroy",
+      "totalHours": 90,
+      "prestationTypes": [
+        {"id": "xenTyq7aeLiJWioI40Bm", "label": "Module de cours", "hours": 90, "occurences": 9}
+      ],
+      "prestationLevels": [
+        {"id": "IlvnzjhVFvE0DnUYb1At", "label": "MBA", "hours": 90, "occurences": 9}
+      ],
+      "professionalDomains": [
+        {"id": "DFOUd1emsHycxhkGv5nN", "label": "Data Test , Analytics & Intelligence artificielle", "hours": 90, "occurences": 9}
+      ],
+      "romeCompetencies": [
+        {"id": "300390", "label": "Intelligence artificielle", "hours": 45, "occurences": 5, "averageWeight": 0.88},
+        {"id": "477937", "label": "Analyse de données", "hours": 45, "occurences": 4, "averageWeight": 0.84}
+      ],
+      "schools": [{"id": "3a0GHm2DT67QP9Hgp2VL", "label": "Paris'Com Sup", "hours": 90, "occurences": 9}],
+      "activitySectors": [],
+      "professionalSpecialties": [],
+      "professionalSubDomains": [],
+      "diplomas": []
+    },
+    {
+      "teacherId": "proma_demo_karim_benali",
+      "totalHours": 75,
+      "prestationTypes": [
+        {"id": "xenTyq7aeLiJWioI40Bm", "label": "Module de cours", "hours": 75, "occurences": 8}
+      ],
+      "prestationLevels": [
+        {"id": "AZQVf30Or12HPtFulAbK", "label": "M2", "hours": 75, "occurences": 8}
+      ],
+      "professionalDomains": [
+        {"id": "uMLPL4YrrVFIkI42oRny", "label": "Marketing, Communication et Marque", "hours": 75, "occurences": 8}
+      ],
+      "romeCompetencies": [
+        {"id": "476815", "label": "Marketing sportif", "hours": 30, "occurences": 3, "averageWeight": 0.79},
+        {"id": "476812", "label": "Communication dans le sport", "hours": 45, "occurences": 5, "averageWeight": 0.81}
+      ],
+      "schools": [{"id": "5VMVolLKynYcQqS4hdAs", "label": "DC LYON", "hours": 75, "occurences": 8}],
+      "activitySectors": [{"id": "Is4uvqCQuLbzegAcgvYJ", "label": "Marketing, Communication & Médias", "hours": 75, "occurences": 8}],
+      "professionalSpecialties": [],
+      "professionalSubDomains": [],
+      "diplomas": []
+    },
+    {
+      "teacherId": "proma_demo_claire_moreau",
+      "totalHours": 100,
+      "prestationTypes": [
+        {"id": "xenTyq7aeLiJWioI40Bm", "label": "Module de cours", "hours": 100, "occurences": 10}
+      ],
+      "prestationLevels": [
+        {"id": "IlvnzjhVFvE0DnUYb1At", "label": "MBA", "hours": 100, "occurences": 10}
+      ],
+      "professionalDomains": [
+        {"id": "h4KFGgiFWUmuhm1SFpI4", "label": "Finance, Gestion & Pilotage de la performance", "hours": 100, "occurences": 10}
+      ],
+      "romeCompetencies": [
+        {"id": "101360", "label": "Analyse financière", "hours": 50, "occurences": 5, "averageWeight": 0.86},
+        {"id": "120731", "label": "Contrôle de gestion", "hours": 50, "occurences": 5, "averageWeight": 0.83}
+      ],
+      "schools": [{"id": "5VMVolLKynYcQqS4hdAs", "label": "DC LYON", "hours": 100, "occurences": 10}],
+      "activitySectors": [],
+      "professionalSpecialties": [],
+      "professionalSubDomains": [],
+      "diplomas": []
+    },
+    {
+      "teacherId": "proma_demo_thomas_bernard",
+      "totalHours": 60,
+      "prestationTypes": [
+        {"id": "xenTyq7aeLiJWioI40Bm", "label": "Module de cours", "hours": 60, "occurences": 6}
+      ],
+      "prestationLevels": [
+        {"id": "AZQVf30Or12HPtFulAbK", "label": "M2", "hours": 60, "occurences": 6}
+      ],
+      "professionalDomains": [
+        {"id": "O0T5JA0voHvdLfc0fJc7", "label": "Droit, Conformité & Gouvernance", "hours": 60, "occurences": 6}
+      ],
+      "romeCompetencies": [
+        {"id": "102510", "label": "Droit des affaires", "hours": 30, "occurences": 3, "averageWeight": 0.80},
+        {"id": "492508", "label": "Conformité réglementaire", "hours": 30, "occurences": 3, "averageWeight": 0.78}
+      ],
+      "schools": [{"id": "3a0GHm2DT67QP9Hgp2VL", "label": "Paris'Com Sup", "hours": 60, "occurences": 6}],
+      "activitySectors": [{"id": "Nm91CEeN8cvdeEqNAaMf", "label": "Droit, Justice & Institutions", "hours": 60, "occurences": 6}],
+      "professionalSpecialties": [],
+      "professionalSubDomains": [],
+      "diplomas": []
+    },
+    {
+      "teacherId": "proma_demo_amelie_petit",
+      "totalHours": 55,
+      "prestationTypes": [
+        {"id": "xenTyq7aeLiJWioI40Bm", "label": "Module de cours", "hours": 55, "occurences": 5}
+      ],
+      "prestationLevels": [
+        {"id": "IlvnzjhVFvE0DnUYb1At", "label": "MBA", "hours": 55, "occurences": 5}
+      ],
+      "professionalDomains": [
+        {"id": "gw4pTSyC0Ubhz6hrUtDU", "label": "Ressources humaines & Développement des talents", "hours": 55, "occurences": 5}
+      ],
+      "romeCompetencies": [
+        {"id": "477937", "label": "Gestion des ressources humaines", "hours": 55, "occurences": 5, "averageWeight": 0.77}
+      ],
+      "schools": [{"id": "5VMVolLKynYcQqS4hdAs", "label": "DC LYON", "hours": 55, "occurences": 5}],
+      "activitySectors": [],
+      "professionalSpecialties": [],
+      "professionalSubDomains": [],
+      "diplomas": []
+    },
+    {
+      "teacherId": "proma_demo_julien_roux",
+      "totalHours": 140,
+      "prestationTypes": [
+        {"id": "IvVACPcM15dxCGYmHsyg", "label": "Formation professionnelle", "hours": 60, "occurences": 3},
+        {"id": "xenTyq7aeLiJWioI40Bm", "label": "Module de cours", "hours": 80, "occurences": 8}
+      ],
+      "prestationLevels": [
+        {"id": "AZQVf30Or12HPtFulAbK", "label": "M2", "hours": 70, "occurences": 7},
+        {"id": "IlvnzjhVFvE0DnUYb1At", "label": "MBA", "hours": 70, "occurences": 4}
+      ],
+      "professionalDomains": [
+        {"id": "MyWvJO8YU6qQMKqLkM51", "label": "Commerce, Vente & Développement commerciale", "hours": 140, "occurences": 11}
+      ],
+      "romeCompetencies": [
+        {"id": "508871", "label": "Techniques de vente", "hours": 70, "occurences": 7, "averageWeight": 0.84},
+        {"id": "121747", "label": "Négociation commerciale", "hours": 70, "occurences": 4, "averageWeight": 0.81}
+      ],
+      "schools": [
+        {"id": "3a0GHm2DT67QP9Hgp2VL", "label": "Paris'Com Sup", "hours": 70, "occurences": 5},
+        {"id": "5VMVolLKynYcQqS4hdAs", "label": "DC LYON", "hours": 70, "occurences": 6}
+      ],
+      "activitySectors": [{"id": "gmgRgNAZsgjRJgoJdyqM", "label": "Commerce & Distribution", "hours": 140, "occurences": 11}],
+      "professionalSpecialties": [],
+      "professionalSubDomains": [],
+      "diplomas": []
+    },
+    {
+      "teacherId": "proma_demo_nadia_el_amrani",
+      "totalHours": 85,
+      "prestationTypes": [
+        {"id": "xenTyq7aeLiJWioI40Bm", "label": "Module de cours", "hours": 85, "occurences": 8}
+      ],
+      "prestationLevels": [
+        {"id": "IlvnzjhVFvE0DnUYb1At", "label": "MBA", "hours": 85, "occurences": 8}
+      ],
+      "professionalDomains": [
+        {"id": "HWYCrAbu4jSsMrVq4T5y", "label": "Logistique, Achats & Supply chain", "hours": 85, "occurences": 8}
+      ],
+      "romeCompetencies": [
+        {"id": "481236", "label": "Gestion des stocks", "hours": 42, "occurences": 4, "averageWeight": 0.79},
+        {"id": "120963", "label": "Supply chain management", "hours": 43, "occurences": 4, "averageWeight": 0.82}
+      ],
+      "schools": [{"id": "3a0GHm2DT67QP9Hgp2VL", "label": "Paris'Com Sup", "hours": 85, "occurences": 8}],
+      "activitySectors": [],
+      "professionalSpecialties": [],
+      "professionalSubDomains": [],
+      "diplomas": []
+    }
+  ],
+  "calendarEvents": [
+    {
+      "id": "proma_demo_evt_martin_1",
+      "teacherId": "proma_demo_martin_dupont",
+      "title": "Pilotage de projet agile — RNCP11543",
+      "school": "DC PARIS",
+      "start": "2026-06-15T09:00:00",
+      "end": "2026-06-15T17:00:00",
+      "hours": 8,
+      "prestationType": "Module de cours",
+      "prestationLevel": "M2",
+      "professionalDomain": "Entrepreneuriat & Innovation",
+      "professionalDomainId": "WARXaVNw24zeR5P87tnT",
+      "professionalSubDomain": "Création d'entreprise & entrepreneuriat",
+      "professionalSubDomainId": "8uU9EKGdYZU4Kvs6eO1t",
+      "romeCompetenciesIds": ["404364", "120246", "491422"],
+      "romeCompetenciesScores": [0.88, 0.85, 0.79],
+      "activitySectors": ["Entrepreneuriat & Startups"],
+      "activitySectorIds": ["tYF5jg5Q1I8j0e4c20BW"]
+    },
+    {
+      "id": "proma_demo_evt_sophie_1",
+      "teacherId": "proma_demo_sophie_leroy",
+      "title": "Machine Learning appliqué",
+      "school": "Paris'Com Sup",
+      "start": "2026-06-20T14:00:00",
+      "end": "2026-06-20T18:00:00",
+      "hours": 4,
+      "prestationType": "Module de cours",
+      "prestationLevel": "MBA",
+      "professionalDomain": "Data Test , Analytics & Intelligence artificielle",
+      "professionalDomainId": "DFOUd1emsHycxhkGv5nN",
+      "romeCompetenciesIds": ["300390", "477937"],
+      "romeCompetenciesScores": [0.90, 0.86],
+      "activitySectors": ["Technologie & Digital"],
+      "activitySectorIds": ["kzEsaKpnXGTIidyQ5lNz"]
+    },
+    {
+      "id": "proma_demo_evt_karim_1",
+      "teacherId": "proma_demo_karim_benali",
+      "title": "Stratégie marketing digital",
+      "school": "DC LYON",
+      "start": "2026-07-02T09:00:00",
+      "end": "2026-07-02T12:30:00",
+      "hours": 3.5,
+      "prestationType": "Module de cours",
+      "prestationLevel": "M2",
+      "professionalDomain": "Marketing, Communication et Marque",
+      "professionalDomainId": "uMLPL4YrrVFIkI42oRny",
+      "romeCompetenciesIds": ["476815", "476812"],
+      "romeCompetenciesScores": [0.82, 0.80],
+      "activitySectors": ["Marketing, Communication & Médias"],
+      "activitySectorIds": ["Is4uvqCQuLbzegAcgvYJ"]
+    },
+    {
+      "id": "proma_demo_evt_claire_1",
+      "teacherId": "proma_demo_claire_moreau",
+      "title": "Contrôle de gestion avancé",
+      "school": "DC LYON",
+      "start": "2026-06-25T09:00:00",
+      "end": "2026-06-25T17:00:00",
+      "hours": 8,
+      "prestationType": "Module de cours",
+      "prestationLevel": "MBA",
+      "professionalDomain": "Finance, Gestion & Pilotage de la performance",
+      "professionalDomainId": "h4KFGgiFWUmuhm1SFpI4",
+      "romeCompetenciesIds": ["101360", "120731"],
+      "romeCompetenciesScores": [0.87, 0.84],
+      "activitySectors": ["Finance & Assurance"],
+      "activitySectorIds": ["gmgRgNAZsgjRJgoJdyqM"]
+    },
+    {
+      "id": "proma_demo_evt_julien_dispo",
+      "teacherId": "proma_demo_julien_roux",
+      "title": "Techniques de négociation B2B",
+      "school": "DC PARIS",
+      "start": "2026-08-10T09:00:00",
+      "end": "2026-08-10T17:00:00",
+      "hours": 8,
+      "prestationType": "Formation professionnelle",
+      "prestationLevel": "M2",
+      "professionalDomain": "Commerce, Vente & Développement commerciale",
+      "professionalDomainId": "MyWvJO8YU6qQMKqLkM51",
+      "romeCompetenciesIds": ["508871", "121747"],
+      "romeCompetenciesScores": [0.85, 0.83],
+      "activitySectors": ["Commerce & Distribution"],
+      "activitySectorIds": ["gmgRgNAZsgjRJgoJdyqM"]
+    }
+  ]
+}
